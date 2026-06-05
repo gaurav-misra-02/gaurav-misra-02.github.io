@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Misra</title>
+    <meta name="description" content="Software Engineer at Adobe Experience Platform. IIT Bombay, Mechanical Engineering + CS.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- Hero -->
+        <section id="hero">
+            <h1>Gaurav Misra</h1>
+            <p class="subtitle">Software Engineer &middot; IIT Bombay &middot; Adobe Experience Platform</p>
+            <div class="hero-links">
+                <a href="mailto:gauravmisra2002@gmail.com">Email</a>
+                <a href="https://github.com/gaurav-misra-02" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://linkedin.com/in/gaurav-misra-02" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="fade-in">
+            <h2>About</h2>
+            <p>I'm a software engineer at Adobe Experience Platform, where I build the knowledge graph that powers Adobe's RAG-based AI Assistant. I graduated from IIT Bombay with a degree in Mechanical Engineering and a minor in Computer Science, finishing in the top 8% of my class with a GPA of 9.01/10.</p>
+            <p>My work spans distributed systems, data engineering, and machine learning — from low-latency ingestion pipelines to multi-modal retrieval systems. I'm particularly drawn to problems at the intersection of systems and intelligence.</p>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="fade-in">
+            <h2>Experience</h2>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <h3>Adobe Systems</h3>
+                        <p class="role">Software Engineer, Knowledge Base Team &middot; Adobe Experience Platform</p>
+                    </div>
+                    <span class="date">Jun 2024 &ndash; Present</span>
+                </div>
+                <ul>
+                    <li>Building the knowledge graph that powers Adobe's RAG-based AI Assistant, modeling entity relationships at scale</li>
+                    <li>Engineered a low-latency data hydration pipeline in Java, reducing data staleness from ~24h to &lt;30s via Snowflake's Delta Direct</li>
+                    <li>Optimized Databricks cluster sizing for ETL jobs through performance profiling, saving $1.25Mn annually</li>
+                    <li>Designed a de-duplication algorithm using query ASTs and SAT-solver equivalence checks</li>
+                    <li>Received the Adobe DX Spotlight recognition for high-impact deliverables</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <h3>Adobe Systems</h3>
+                        <p class="role">Research Intern &middot; Media and Data Science Research Lab</p>
+                    </div>
+                    <span class="date">May &ndash; Aug 2023</span>
+                </div>
+                <ul>
+                    <li>Built foundation models for multi-modal layouts, enabling conversational design and editing of documents</li>
+                    <li>Designed novel pre-training objectives (Spatial Content Parsing, DSL&ndash;Image Matching), improving average IoU by over 20% on the RICO and Crello benchmarks</li>
+                    <li>Authored a patent on the proposed pre-training framework, currently under review within Adobe</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Research -->
+        <section id="research" class="fade-in">
+            <h2>Research &amp; Publications</h2>
+            <div class="research-grid">
+                <div class="research-card">
+                    <span class="venue-badge">ICCE 2025 &middot; IIT Madras</span>
+                    <h3>RoboTuB: Retrieval-Augmented Tutoring for Adaptive Learning in STEM MOOCs</h3>
+                    <p class="authors">Avijit Pandey, <strong>Gaurav Misra</strong>, Sunny Prakash Prajapati, Syaamantak Das</p>
+                    <p>A tutoring system combining retrieval-based reasoning with pedagogical scaffolding. Demonstrated 15.8% higher problem-solving accuracy and reduced cognitive load in a user study.</p>
+                </div>
+                <div class="research-card">
+                    <span class="venue-badge">Green Challenge 2024 &middot; TU Denmark</span>
+                    <h3>PharmaSee: Automated Identification, Separation, and Disposal of Pharmaceutical Medications</h3>
+                    <p class="authors">Arushi Srivastava, <strong>Gaurav Misra</strong></p>
+                    <p>A device for safe pharmaceutical waste disposal using computer vision and embedded control systems, presented to an international panel at the Technical University of Denmark.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="fade-in">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Autonomous Perception System</h3>
+                    <p class="project-meta">SeDriCa &middot; IIT Bombay &middot; 2022&ndash;2024</p>
+                    <p>Computer Vision lead on India's first Level 5 autonomous car. Integrated object detection, monocular depth estimation, and LiDAR for sub-0.8s inference. Won 1st at Flipkart GRID 5.0.</p>
+                    <div class="tags"><span>Computer Vision</span><span>LiDAR</span><span>Object Detection</span></div>
+                </div>
+                <div class="project-card">
+                    <h3>RoboTuB RAG Framework</h3>
+                    <p class="project-meta">IIT Bombay &middot; 2023&ndash;2024</p>
+                    <p>Built a retrieval-augmented tutoring system with theory, simulation, and code retrieval pipelines, conversational memory, and periodic summarization for adaptive STEM learning.</p>
+                    <div class="tags"><span>RAG</span><span>LLM</span><span>NLP</span></div>
+                </div>
+                <div class="project-card">
+                    <h3>Quantum Passenger Reaccommodation</h3>
+                    <p class="project-meta">Inter-IIT Tech Meet 12.0 &middot; 2023</p>
+                    <p>Led an 8-member team building a quantum-classical hybrid optimizer for airline passenger reaccommodation. Implemented QUBO-based optimization on Qiskit and D-Wave with sub-1s runtimes.</p>
+                    <div class="tags"><span>Quantum Computing</span><span>Optimization</span><span>Qiskit</span></div>
+                </div>
+                <div class="project-card">
+                    <h3>Deep Learning Optimization</h3>
+                    <p class="project-meta">IIT Bombay &middot; 2023&ndash;2024</p>
+                    <p>Researched alternatives to standard optimizers. Developed a multi-seed pruning framework improving convergence by 14.3%, trained an RL agent via Guided Policy Search, and designed a modified Adam variant.</p>
+                    <div class="tags"><span>PyTorch</span><span>Reinforcement Learning</span><span>Optimization</span></div>
+                </div>
+                <div class="project-card">
+                    <h3>PharmaSee</h3>
+                    <p class="project-meta">2024</p>
+                    <p>Prototyped a medical waste disposal device using OCR and LLM-based reasoning to identify medicine types in &lt;1s, with automated expiry tracking and disposal routines.</p>
+                    <div class="tags"><span>OCR</span><span>LLM</span><span>Embedded Systems</span></div>
+                </div>
+                <div class="project-card">
+                    <h3>Neural Machine Translation</h3>
+                    <p class="project-meta">IIT Bombay &middot; 2023</p>
+                    <p>Built an English-to-German translator by integrating scaled dot-product attention into LSTMs, using teacher forcing and min Bayes risk decoding. Achieved an F1 score of 0.79.</p>
+                    <div class="tags"><span>Transformers</span><span>Seq2Seq</span><span>PyTorch</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="fade-in">
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <h3>Indian Institute of Technology Bombay</h3>
+                        <p class="role">B.Tech, Mechanical Engineering &middot; Minor in Computer Science &middot; GPA 9.01/10</p>
+                    </div>
+                    <span class="date">2020 &ndash; 2024</span>
+                </div>
+                <div class="honours">
+                    <span>Dept. Technical Roll of Honour</span>
+                    <span>KVPY Science Fellow</span>
+                    <span>JEE Advanced AIR 966</span>
+                    <span>JEE Main 99.95 percentile</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="fade-in">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h4>Languages</h4>
+                    <div class="tags"><span>Java</span><span>Python</span><span>C++</span><span>SQL</span><span>Scala</span></div>
+                </div>
+                <div class="skill-group">
+                    <h4>ML Frameworks</h4>
+                    <div class="tags"><span>PyTorch</span><span>TensorFlow</span></div>
+                </div>
+                <div class="skill-group">
+                    <h4>Infra &amp; Cloud</h4>
+                    <div class="tags"><span>Spark</span><span>Databricks</span><span>Snowflake</span><span>Terraform</span><span>Jenkins</span><span>Argo</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="fade-in">
+            <h2>Contact</h2>
+            <p>I'm always open to interesting conversations &mdash; about systems, research, or just something curious.</p>
+            <div class="contact-links">
+                <a href="mailto:gauravmisra2002@gmail.com">gauravmisra2002@gmail.com</a>
+                <a href="https://github.com/gaurav-misra-02" target="_blank" rel="noopener">github.com/gaurav-misra-02</a>
+                <a href="https://linkedin.com/in/gaurav-misra-02" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gaurav Misra &middot; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
